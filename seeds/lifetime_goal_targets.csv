@@ -1,0 +1,31 @@
+goal_id,status,season,goal_created_date,description,goal_type,achieved_meet_id,notes
+l1,open,2026,2026-11-27,200000 total yards,tota_yards,,
+l2,open,2026,2026-11-27,400000 total yards,tota_yards,,
+l3,open,2026,2026-11-27,600000 total yards,tota_yards,,
+l4,open,2026,2026-11-27,800000 total yards,tota_yards,,
+l5,open,2026,2026-11-27,1000000 total yards,tota_yards,,
+l6,open,2026,2026-11-27,2000000 total yards,tota_yards,,
+l7,open,2026,2026-11-27,3000000 total yards,tota_yards,,
+l8,open,2026,2026-11-27,4000000 total yards,tota_yards,,
+l9,open,2026,2026-11-27,5000000 total yards,tota_yards,,
+l10,open,2026,2026-11-27,6000000 total yards,tota_yards,,
+l11,open,2026,2026-11-27,7000000 total yards,tota_yards,,
+l12,open,2026,2026-11-27,8000000 total yards,tota_yards,,
+l13,open,2026,2026-11-27,9000000 total yards,tota_yards,,
+l14,open,2026,2026-11-27,10000000 total yards,tota_yards,,
+l15,open,2026,2026-11-27,5 meets,total_meets,,
+l16,open,2026,2026-11-27,20 meets,total_meets,,
+l17,open,2026,2026-11-27,50 meets,total_meets,,
+l18,open,2026,2026-11-27,100 meets,total_meets,,
+l19,open,2026,2026-11-27,20 races,total_race,,
+l20,open,2026,2026-11-27,40 races,total_race,,
+l21,open,2026,2026-11-27,60 races,total_race,,
+l22,open,2026,2026-11-27,80 races,total_race,,
+l23,open,2026,2026-11-27,100 races,total_race,,
+l24,open,2026,2026-11-27,200 races,total_race,,
+l25,open,2026,2026-11-27,400 races,total_race,,
+l26,open,2026,2026-11-27,600 races,total_race,,
+
+
+
+
