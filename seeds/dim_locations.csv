@@ -1,0 +1,7 @@
+location_id,facility_name,address,city,state,zip,country,latitude,longitude,course
+000,Home,81 Strathmore Rd,Brighton,MA,02135,42.339093070420944,-71.14937742216978,N/A
+001,West Suburban YMCA,276 Church St,Newton,MA,02458,United States,42.35480211279988,-71.1914669798644,SCY
+002,Charles River Aquatics,900 Worcester St,Wellesley,MA,02482,United States,SCY
+003,Shamrock Swim Club,411 Unquity Rd,Milton,MA,02186,United States,42.234245754710194,-71.09142011117282United States,SCY
+004,GBM Swim Club,48 Andrew Jarvis Dr,Portsmouth,NH,03801,United States,43.058413480449836,-70.76566817445261,SCM
+005,Boston University,915 Commonwealth Ave,Boston,MA,02215,United States,42.35165418101605, -71.11541936082959,SCM
